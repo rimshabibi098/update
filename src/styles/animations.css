@@ -1,0 +1,65 @@
+/* 1. Floating Animation (For Coffee Cups & Beans) */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* 2. Soft Steam Effect (For Hot Coffee Images) */
+@keyframes steam {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  50% { transform: translateY(-10px) scale(1.2); opacity: 0.5; }
+  100% { transform: translateY(-20px) scale(1.5); opacity: 0; }
+}
+
+.animate-steam {
+  animation: steam 4s linear infinite;
+}
+
+/* 3. Reveal Text (Smooth Slide Up) */
+@keyframes reveal {
+  from { clip-path: inset(100% 0 0 0); transform: translateY(30px); }
+  to { clip-path: inset(0 0 0 0); transform: translateY(0); }
+}
+
+.animate-reveal {
+  animation: reveal 1.2s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+/* 4. Subtle Pulse (For Buttons & Indicators) */
+@keyframes gold-glow {
+  0% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.4); }
+  70% { box-shadow: 0 0 0 15px rgba(234, 179, 8, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0); }
+}
+
+.animate-gold-glow {
+  animation: gold-glow 2s infinite;
+}
+
+/* 5. Background Pan (For Hero Section Gradients) */
+@keyframes pan-bg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-pan-bg {
+  background-size: 200% 200%;
+  animation: pan-bg 15s linear infinite;
+}
+
+/* 6. Staggered Fade In */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
